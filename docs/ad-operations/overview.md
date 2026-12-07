@@ -24,7 +24,8 @@
 - 입찰가 변경
 - 예산 변경 (고정값 증감, 비율 증감 가능)
 - 스케쥴 설정
-![26/12/4 업데이트 사항 ](../assets/img/ops-setting-update.png)
+
+  ![26/12/4 업데이트 사항 ](../assets/img/ops-setting-update.png)
 - 2026/12/04 update : 스케쥴 설정시 , 요일별 , 또는 특정 날짜 구간 및 시간대로 규칙을 추가할 수 있습니다. 
 
 !!! warning
